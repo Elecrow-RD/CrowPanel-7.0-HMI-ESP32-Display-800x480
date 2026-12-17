@@ -7,8 +7,9 @@
 |      | Hardware | Software | Remark |
 | ---- | -------- | -------- | ------ |
 | 1    | V1.0     | V1.0     | old |
-| 1    | V2.0     | V2.0     | old |
-| 1    | V3.0     | V3.0     | latest |
+| 2    | V2.0     | V2.0     | old |
+| 3    | V3.0     | V3.0     | old |
+| 4    | V3.1     | V3.0     | latest |
 
 **Version 2.0** adds an automatic download feature over Version 1.0, eliminating the need to press boot+reset again before downloading the program.
 
@@ -31,6 +32,8 @@
   delay(100);
   
   Out.setMode(IO1, IO_INPUT);
+
+**Version 3.1** has been optimized; all code is based on version 3.0.
 
 ### 3, product information
 
